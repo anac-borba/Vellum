@@ -136,6 +136,12 @@ Veja o [histórico de versões](CHANGELOG.md) e o [guia de contribuição](CONTR
 
 Leia o [estudo de caso](docs/estudo-de-caso.md) para a história completa do projeto.
 
+## Análise dos dados
+
+O uso entra no meu [armazém de dados](https://github.com/anac-borba/armazem-de-dados), sem o texto das perguntas, para mostrar onde falta guia e quais resolvem mais. O significado, a origem e o prazo de cada campo estão no catálogo de lá.
+
+Por enquanto ele usa um cenário simulado, que roda o código deste projeto.
+
 ## Licença
 
 MIT
